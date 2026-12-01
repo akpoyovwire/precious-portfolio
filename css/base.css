@@ -1,0 +1,85 @@
+/* ==========================================================
+   BASE: colours, fonts, grain, one palette per section
+   ========================================================== */
+
+@property --on {
+  syntax: '<number>';
+  inherits: false;
+  initial-value: 0;
+}
+
+:root {
+  --ink: #120D1F;
+  --paper: #FBF8F1;
+  --violet: #6C3CFF;
+  --lime: #C6FF3D;
+  --coral: #FF5A36;
+  --pink: #FF8AD8;
+  --sky: #4AD4FF;
+  --sun: #FFD23F;
+
+  --display: 'Anton', Impact, sans-serif;
+  --serif: 'Instrument Serif', Georgia, serif;
+  --body: 'Bricolage Grotesque', system-ui, sans-serif;
+  --mono: 'DM Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  font: 400 1rem/1.5 var(--body);
+  color: var(--ink);
+  background: #ffffff;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+::selection {
+  background: var(--lime);
+}
+
+:focus-visible {
+  outline: 3px solid var(--violet);
+  outline-offset: 3px;
+}
+
+/* Paper grain laid over the whole site */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+  opacity: .16;
+  mix-blend-mode: multiply;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E");
+}
+
+/* Palettes: --bg is the page tint, --a is strong, --b is bright */
+[data-s="1"] { --bg: #FFD9C7; --a: var(--coral);  --b: var(--sun); }
+[data-s="2"] { --bg: #DCD0FF; --a: var(--violet); --b: var(--pink); }
+[data-s="3"] { --bg: #E4FFA8; --a: #1F7A4D;       --b: var(--lime); }
+[data-s="4"] { --bg: #C9F0FF; --a: #1B5CFF;       --b: var(--sky); }
+[data-s="5"] { --bg: #FFD0F0; --a: #E0289C;       --b: var(--coral); }
+[data-s="6"] { --bg: #FFEFA3; --a: var(--violet); --b: var(--lime); }
+
+/* Picture for each section (path is relative to this css folder) */
+[data-s="1"] { --img: url(../assets/img/about.jpg); }
+[data-s="2"] { --img: url(../assets/img/skills.jpg); }
+[data-s="3"] { --img: url(../assets/img/beyond.jpg); }
+[data-s="4"] { --img: url(../assets/img/vision.jpg); }
+[data-s="5"] { --img: url(../assets/img/interests.jpg); }
+[data-s="6"] { --img: url(../assets/img/contact.jpg); }

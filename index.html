@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dokubo Precious Sokieprim | Software Developer &amp; Digital Illustrator</title>
+  <meta name="description" content="Portfolio of Dokubo Precious Sokieprim, software developer, web developer, creative technologist and digital illustrator in Port Harcourt, Nigeria.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:wght@400;600;700&family=DM+Mono:wght@500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/motion.css">
+</head>
+
+<body>
+
+<!-- Background colour that changes with the active card -->
+<div class="bg" aria-hidden="true">
+  <i class="f" data-s="1"></i>
+  <i class="f" data-s="2"></i>
+  <i class="f" data-s="3"></i>
+  <i class="f" data-s="4"></i>
+  <i class="f" data-s="5"></i>
+  <i class="f" data-s="6"></i>
+</div>
+
+<div class="stage">
+
+  <!-- LEFT: name, photo, intro -->
+  <aside class="left">
+
+    <header>
+      <h1 class="name">
+        <span>Dokubo</span>
+        <span>Precious</span>
+        <span>Sokieprim</span>
+      </h1>
+      <p class="role">Software developer, web developer, creative technologist and digital illustrator.</p>
+    </header>
+
+    <div class="mid">
+      <figure class="photo">
+        <i></i>
+        <svg class="badge" viewBox="0 0 100 100" aria-hidden="true">
+          <defs>
+            <path id="ring" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/>
+          </defs>
+          <circle cx="50" cy="50" r="48"/>
+          <text>
+            <textPath href="#ring" textLength="236" lengthAdjust="spacing">CERTIFIED ★ CERTIFIED ★ CERTIFIED ★ CERTIFIED ★</textPath>
+          </text>
+        </svg>
+      </figure>
+
+      <div class="says">
+        <p class="f" data-s="1">Hi, I’m Precious. Curious who’s behind the code? Open the About card <span class="pc">on the right</span><span class="ph">below</span>. <span class="arr">→</span></p>
+        <p class="f" data-s="2">Code, craft and character. Open Skills and see what’s in the toolkit. <span class="arr">→</span></p>
+        <p class="f" data-s="3">There’s an illustrator behind the engineer. Open Beyond <span class="pc">on the right</span><span class="ph">below</span>. <span class="arr">→</span></p>
+        <p class="f" data-s="4">Where am I headed? Open the Vision card and find out. <span class="arr">→</span></p>
+        <p class="f" data-s="5">What keeps me curious? Open Interests <span class="pc">on the right</span><span class="ph">below</span>. <span class="arr">→</span></p>
+        <p class="f" data-s="6">Let’s build something together. Open Contact and say hello. <span class="arr">→</span></p>
+      </div>
+    </div>
+
+  </aside>
+
+
+  <!-- MIDDLE: cards (scroll down on desktop, swipe sideways on phone) -->
+  <main class="reel">
+
+    <a class="card" id="c-about" data-s="1" href="#p-about">
+      <span class="pic"><i class="gray"></i><i class="color"></i></span>
+      <img class="ico" src="assets/svg/about.svg" alt="">
+      <b class="word">About</b>
+    </a>
+
+    <a class="card" id="c-skills" data-s="2" href="#p-skills">
+      <span class="pic"><i class="gray"></i><i class="color"></i></span>
+      <img class="ico" src="assets/svg/skills.svg" alt="">
+      <b class="word">Skills</b>
+    </a>
+
+    <a class="card" id="c-beyond" data-s="3" href="#p-beyond">
+      <span class="pic"><i class="gray"></i><i class="color"></i></span>
+      <img class="ico" src="assets/svg/beyond.svg" alt="">
+      <b class="word">Beyond</b>
+    </a>
+
+    <a class="card" id="c-vision" data-s="4" href="#p-vision">
+      <span class="pic"><i class="gray"></i><i class="color"></i></span>
+      <img class="ico" src="assets/svg/vision.svg" alt="">
+      <b class="word">Vision</b>
+    </a>
+
+    <a class="card" id="c-interests" data-s="5" href="#p-interests">
+      <span class="pic"><i class="gray"></i><i class="color"></i></span>
+      <img class="ico" src="assets/svg/interests.svg" alt="">
+      <b class="word">Interests</b>
+    </a>
+
+    <a class="card" id="c-contact" data-s="6" href="#p-contact">
+      <span class="pic"><i class="gray"></i><i class="color"></i></span>
+      <img class="ico" src="assets/svg/contact.svg" alt="">
+      <b class="word">Contact</b>
+    </a>
+
+  </main>
+
+
+  <!-- Copyright: bottom-left on desktop, under the cards on phone -->
+  <small class="copy">© 2026 Dokubo Precious Sokieprim. All rights reserved.</small>
+
+
+  <!-- RIGHT on desktop, bottom bar on phone -->
+  <nav class="index" aria-label="Sections">
+    <a class="f" data-s="1" href="#c-about">About</a>
+    <a class="f" data-s="2" href="#c-skills">Skills</a>
+    <a class="f" data-s="3" href="#c-beyond">Beyond</a>
+    <a class="f" data-s="4" href="#c-vision">Vision</a>
+    <a class="f" data-s="5" href="#c-interests">Interests</a>
+    <a class="f" data-s="6" href="#c-contact">Contact</a>
+  </nav>
+
+</div>
+
+
+<!-- ===== ABOUT ===== -->
+<section class="page" id="p-about" data-s="1">
+
+  <header class="bar">
+    <span>Dokubo Precious Sokieprim</span>
+    <a class="close" href="#c-about"><i></i></a>
+  </header>
+
+  <div class="marq rise" aria-hidden="true">
+    <p>
+      <span>Hello</span><span>Curious</span><span>Creative</span><span>Builder</span>
+      <span>Hello</span><span>Curious</span><span>Creative</span><span>Builder</span>
+      <span>Hello</span><span>Curious</span><span>Creative</span><span>Builder</span>
+      <span>Hello</span><span>Curious</span><span>Creative</span><span>Builder</span>
+      <span>Hello</span><span>Curious</span><span>Creative</span><span>Builder</span>
+      <span>Hello</span><span>Curious</span><span>Creative</span><span>Builder</span>
+    </p>
+    <p>
+      <span>Hello</span><span>Curious</span><span>Creative</span><span>Builder</span>
+      <span>Hello</span><span>Curious</span><span>Creative</span><span>Builder</span>
+      <span>Hello</span><span>Curious</span><span>Creative</span><span>Builder</span>
+      <span>Hello</span><span>Curious</span><span>Creative</span><span>Builder</span>
+      <span>Hello</span><span>Curious</span><span>Creative</span><span>Builder</span>
+      <span>Hello</span><span>Curious</span><span>Creative</span><span>Builder</span>
+    </p>
+  </div>
+
+  <h2 class="big rise">About</h2>
+
+  <div class="grid rise">
+    <figure class="fig"><i class="gray"></i><i class="color"></i></figure>
+
+    <div class="txt">
+      <p class="lead">I’m Dokubo Precious Sokieprim, a Computer Science student, aspiring software engineer, web developer and creative digital illustrator with a passion for technology, innovation and creative problem-solving.</p>
+
+      <p>I believe technology is more than writing code. It is about turning <mark>imagination into reality</mark> and building solutions that make everyday life easier.</p>
+
+      <p>My interests span software engineering, web technologies, digital product development, interface design and digital illustration. I enjoy combining technical knowledge with artistic creativity to build digital experiences that are both functional and visually engaging.</p>
+
+      <p>I’m constantly exploring new technologies, developing my skills, and challenging myself to think beyond conventional solutions.</p>
+    </div>
+  </div>
+
+  <blockquote class="pull rise">I don’t just want to use technology. I want to understand it, create with it, and use it to build solutions that matter.</blockquote>
+
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section class="page" id="p-skills" data-s="2">
+
+  <header class="bar">
+    <span>Dokubo Precious Sokieprim</span>
+    <a class="close" href="#c-skills"><i></i></a>
+  </header>
+
+  <div class="marq rise" aria-hidden="true">
+    <p>
+      <span>Code</span><span>Design</span><span>Draw</span><span>Debug</span>
+      <span>Code</span><span>Design</span><span>Draw</span><span>Debug</span>
+      <span>Code</span><span>Design</span><span>Draw</span><span>Debug</span>
+      <span>Code</span><span>Design</span><span>Draw</span><span>Debug</span>
+      <span>Code</span><span>Design</span><span>Draw</span><span>Debug</span>
+      <span>Code</span><span>Design</span><span>Draw</span><span>Debug</span>
+      <span>Code</span><span>Design</span><span>Draw</span><span>Debug</span>
+      <span>Code</span><span>Design</span><span>Draw</span><span>Debug</span>
+    </p>
+    <p>
+      <span>Code</span><span>Design</span><span>Draw</span><span>Debug</span>
+      <span>Code</span><span>Design</span><span>Draw</span><span>Debug</span>
+      <span>Code</span><span>Design</span><span>Draw</span><span>Debug</span>
+      <span>Code</span><span>Design</span><span>Draw</span><span>Debug</span>
+      <span>Code</span><span>Design</span><span>Draw</span><span>Debug</span>
+      <span>Code</span><span>Design</span><span>Draw</span><span>Debug</span>
+      <span>Code</span><span>Design</span><span>Draw</span><span>Debug</span>
+      <span>Code</span><span>Design</span><span>Draw</span><span>Debug</span>
+    </p>
+  </div>
+
+  <h2 class="big rise">Skills</h2>
+
+  <div class="grid rise">
+    <figure class="fig"><i class="gray"></i><i class="color"></i></figure>
+
+    <div class="txt">
+      <h3>Technical</h3>
+      <ul class="chips">
+        <li>Web Development</li>
+        <li>Software Development</li>
+        <li>Software Engineering Fundamentals</li>
+        <li>Front-End Development</li>
+        <li>Back-End Development</li>
+        <li>Responsive Website Design</li>
+        <li>User Interface Development</li>
+        <li>Programming &amp; Algorithmic Thinking</li>
+        <li>Database Concepts</li>
+        <li>Debugging &amp; Problem-Solving</li>
+      </ul>
+
+      <h3>Creative</h3>
+      <ul class="chips">
+        <li>Digital Illustration</li>
+        <li>Visual Concept Development</li>
+        <li>Creative Digital Design</li>
+        <li>Graphic Design Fundamentals</li>
+        <li>Artistic Direction</li>
+        <li>Visual Storytelling</li>
+      </ul>
+
+      <h3>Strengths</h3>
+      <ul class="chips">
+        <li>Creative Problem-Solving</li>
+        <li>Analytical Thinking</li>
+        <li>Adaptability &amp; Continuous Learning</li>
+        <li>Innovation &amp; Independent Research</li>
+        <li>Collaboration &amp; Communication</li>
+        <li>Attention to Detail</li>
+      </ul>
+    </div>
+  </div>
+
+</section>
+
+<!-- ===== BEYOND ===== -->
+<section class="page" id="p-beyond" data-s="3">
+
+  <header class="bar">
+    <span>Dokubo Precious Sokieprim</span>
+    <a class="close" href="#c-beyond"><i></i></a>
+  </header>
+
+  <div class="marq rise" aria-hidden="true">
+    <p>
+      <span>Engineer</span><span>Illustrator</span><span>Both</span>
+      <span>Engineer</span><span>Illustrator</span><span>Both</span>
+      <span>Engineer</span><span>Illustrator</span><span>Both</span>
+      <span>Engineer</span><span>Illustrator</span><span>Both</span>
+      <span>Engineer</span><span>Illustrator</span><span>Both</span>
+      <span>Engineer</span><span>Illustrator</span><span>Both</span>
+      <span>Engineer</span><span>Illustrator</span><span>Both</span>
+      <span>Engineer</span><span>Illustrator</span><span>Both</span>
+    </p>
+    <p>
+      <span>Engineer</span><span>Illustrator</span><span>Both</span>
+      <span>Engineer</span><span>Illustrator</span><span>Both</span>
+      <span>Engineer</span><span>Illustrator</span><span>Both</span>
+      <span>Engineer</span><span>Illustrator</span><span>Both</span>
+      <span>Engineer</span><span>Illustrator</span><span>Both</span>
+      <span>Engineer</span><span>Illustrator</span><span>Both</span>
+      <span>Engineer</span><span>Illustrator</span><span>Both</span>
+      <span>Engineer</span><span>Illustrator</span><span>Both</span>
+    </p>
+  </div>
+
+  <h2 class="big rise">Beyond</h2>
+
+  <div class="grid rise">
+    <figure class="fig"><i class="gray"></i><i class="color"></i></figure>
+
+    <div class="txt">
+      <p class="lead">What makes me different is my ability to approach technology from both an engineering and a creative perspective.</p>
+
+      <p>Software development lets me build <mark>functional solutions</mark>. My illustration and creative design abilities let me think visually and approach every project with originality.</p>
+
+      <p>I’m interested in bridging the gap between technology, creativity and human experience.</p>
+
+      <p>My ambition is to develop digital products that are not only technically sound but also meaningful, accessible and enjoyable to use.</p>
+    </div>
+  </div>
+
+  <blockquote class="pull rise">Technically sound. Meaningful. Accessible. Enjoyable to use.</blockquote>
+
+</section>
+
+<!-- ===== VISION ===== -->
+<section class="page" id="p-vision" data-s="4">
+
+  <header class="bar">
+    <span>Dokubo Precious Sokieprim</span>
+    <a class="close" href="#c-vision"><i></i></a>
+  </header>
+
+  <div class="marq rise" aria-hidden="true">
+    <p>
+      <span>Build</span><span>Learn</span><span>Innovate</span>
+      <span>Build</span><span>Learn</span><span>Innovate</span>
+      <span>Build</span><span>Learn</span><span>Innovate</span>
+      <span>Build</span><span>Learn</span><span>Innovate</span>
+      <span>Build</span><span>Learn</span><span>Innovate</span>
+      <span>Build</span><span>Learn</span><span>Innovate</span>
+      <span>Build</span><span>Learn</span><span>Innovate</span>
+      <span>Build</span><span>Learn</span><span>Innovate</span>
+      <span>Build</span><span>Learn</span><span>Innovate</span>
+    </p>
+    <p>
+      <span>Build</span><span>Learn</span><span>Innovate</span>
+      <span>Build</span><span>Learn</span><span>Innovate</span>
+      <span>Build</span><span>Learn</span><span>Innovate</span>
+      <span>Build</span><span>Learn</span><span>Innovate</span>
+      <span>Build</span><span>Learn</span><span>Innovate</span>
+      <span>Build</span><span>Learn</span><span>Innovate</span>
+      <span>Build</span><span>Learn</span><span>Innovate</span>
+      <span>Build</span><span>Learn</span><span>Innovate</span>
+      <span>Build</span><span>Learn</span><span>Innovate</span>
+    </p>
+  </div>
+
+  <h2 class="big rise">Vision</h2>
+
+  <div class="grid rise">
+    <figure class="fig"><i class="gray"></i><i class="color"></i></figure>
+
+    <div class="txt">
+      <p class="lead">My vision is to become a well-rounded software engineer and technology innovator with the ability to create impactful digital products.</p>
+
+      <h3>I aspire to</h3>
+      <ul class="rows sm">
+        <li>Develop innovative software applications.</li>
+        <li>Build professional websites and digital platforms.</li>
+        <li>Explore artificial intelligence and emerging technologies.</li>
+        <li>Improve my software engineering and programming expertise.</li>
+        <li>Combine technology and creativity in meaningful ways.</li>
+        <li>Contribute to projects that solve real-world challenges.</li>
+        <li>Collaborate with talented developers and technology professionals.</li>
+      </ul>
+    </div>
+  </div>
+
+</section>
+
+<!-- ===== INTERESTS ===== -->
+<section class="page" id="p-interests" data-s="5">
+
+  <header class="bar">
+    <span>Dokubo Precious Sokieprim</span>
+    <a class="close" href="#c-interests"><i></i></a>
+  </header>
+
+  <div class="marq rise" aria-hidden="true">
+    <p>
+      <span>Curious</span><span>Always learning</span>
+      <span>Curious</span><span>Always learning</span>
+      <span>Curious</span><span>Always learning</span>
+      <span>Curious</span><span>Always learning</span>
+      <span>Curious</span><span>Always learning</span>
+      <span>Curious</span><span>Always learning</span>
+      <span>Curious</span><span>Always learning</span>
+      <span>Curious</span><span>Always learning</span>
+      <span>Curious</span><span>Always learning</span>
+    </p>
+    <p>
+      <span>Curious</span><span>Always learning</span>
+      <span>Curious</span><span>Always learning</span>
+      <span>Curious</span><span>Always learning</span>
+      <span>Curious</span><span>Always learning</span>
+      <span>Curious</span><span>Always learning</span>
+      <span>Curious</span><span>Always learning</span>
+      <span>Curious</span><span>Always learning</span>
+      <span>Curious</span><span>Always learning</span>
+      <span>Curious</span><span>Always learning</span>
+    </p>
+  </div>
+
+  <h2 class="big rise">Interests</h2>
+
+  <div class="grid rise">
+    <figure class="fig"><i class="gray"></i><i class="color"></i></figure>
+
+    <div class="txt">
+      <ul class="rows">
+        <li>Artificial Intelligence &amp; Machine Learning</li>
+        <li>Software Engineering</li>
+        <li>Web &amp; Application Development</li>
+        <li>Cybersecurity Fundamentals</li>
+        <li>Human-Computer Interaction</li>
+        <li>UI/UX Design</li>
+        <li>Digital Innovation</li>
+        <li>Creative Technology</li>
+      </ul>
+    </div>
+  </div>
+
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="page" id="p-contact" data-s="6">
+
+  <header class="bar">
+    <span>Dokubo Precious Sokieprim</span>
+    <a class="close" href="#c-contact"><i></i></a>
+  </header>
+
+  <div class="marq rise" aria-hidden="true">
+    <p>
+      <span>Say hello</span><span>Let’s build</span>
+      <span>Say hello</span><span>Let’s build</span>
+      <span>Say hello</span><span>Let’s build</span>
+      <span>Say hello</span><span>Let’s build</span>
+      <span>Say hello</span><span>Let’s build</span>
+      <span>Say hello</span><span>Let’s build</span>
+      <span>Say hello</span><span>Let’s build</span>
+      <span>Say hello</span><span>Let’s build</span>
+      <span>Say hello</span><span>Let’s build</span>
+      <span>Say hello</span><span>Let’s build</span>
+    </p>
+    <p>
+      <span>Say hello</span><span>Let’s build</span>
+      <span>Say hello</span><span>Let’s build</span>
+      <span>Say hello</span><span>Let’s build</span>
+      <span>Say hello</span><span>Let’s build</span>
+      <span>Say hello</span><span>Let’s build</span>
+      <span>Say hello</span><span>Let’s build</span>
+      <span>Say hello</span><span>Let’s build</span>
+      <span>Say hello</span><span>Let’s build</span>
+      <span>Say hello</span><span>Let’s build</span>
+      <span>Say hello</span><span>Let’s build</span>
+    </p>
+  </div>
+
+  <h2 class="big rise">Contact</h2>
+
+  <div class="grid rise">
+    <figure class="fig"><i class="gray"></i><i class="color"></i></figure>
+
+    <div class="txt">
+      <dl class="dl">
+        <dt>Email</dt>
+        <dd><a class="roll" href="mailto:dokuboprecious783@gmail.com"><span data-t="Write to me">dokuboprecious783@gmail.com</span></a></dd>
+
+        <dt>Phone</dt>
+        <dd><a class="roll" href="tel:+2347078903207"><span data-t="Call me">07078903207</span></a></dd>
+
+        <dt>Social</dt>
+        <dd><span class="roll"><span data-t="@cinful">@cinful</span></span></dd>
+
+        <dt>Location</dt>
+        <dd><span class="roll"><span data-t="Hello from Nigeria">Port Harcourt, Nigeria</span></span></dd>
+
+  
+      </dl>
+
+      <p class="lead">Building Ideas. Creating Solutions. Shaping Digital Experiences.</p>
+    </div>
+  </div>
+
+  <blockquote class="pull rise">Driven by curiosity, powered by creativity, and inspired by innovation. Every great digital solution begins with an idea and the courage to build it.</blockquote>
+
+</section>
+
+</body>
+</html>
